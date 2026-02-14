@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArabCraft • لانشر السيرفر</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- خلفية متحركة -->
+    <div class="gradient-bg"></div>
+    <div class="particles"></div>
+    <div class="floating-shapes"></div>
+
+    <div class="container">
+        <!-- شريط التنقل -->
+        <nav class="navbar">
+            <div class="logo">
+                <img src="https://g.top4top.io/p_3697l9ox21.png" alt="ArabCraft" class="logo-img">
+                <span class="logo-text">Arab<span class="orange">Craft</span></span>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="active">الرئيسية</a>
+                <a href="#about">حول</a>
+                <a href="#rules">القوانين</a>
+                <a href="#suggestions">الاقتراحات</a>
+                <a href="#report">الإبلاغ</a>
+            </div>
+            <div class="nav-buttons">
+                <div id="userProfile">
+                    <a href="/auth/discord" class="btn-login" id="loginBtn">
+                        <i class="fab fa-discord"></i> تسجيل الدخول
+                    </a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- قسم حالة السيرفر -->
+        <div class="server-status-bar" id="serverStatusBar">
+            <div class="status-container">
+                <span class="status-label">حالة السيرفر:</span>
+                <span class="status-value" id="statusValue">🟢 مفتوح</span>
+            </div>
+        </div>
+
+        <!-- قسم الرئيسية -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="glow-text">مرحباً بك في <span class="orange">ArabCraft</span></h1>
+                <p class="subtitle">أفضل لانشر سيرفر ماين كرافت عربي • حماية • سلاسة • متعة</p>
+                <div class="hero-stats">
+                    <div class="stat-item"><i class="fas fa-users"></i> <span>+250</span> عضو</div>
+                    <div class="stat-item"><i class="fas fa-shield-alt"></i> <span>24/7</span> حماية</div>
+                    <div class="stat-item"><i class="fas fa-store"></i> <span>متجر</span> متكامل</div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="https://discord.gg/Q6xySAXV" target="_blank" class="btn-primary"><i class="fab fa-discord"></i> انضم للسيرفر</a>
+                    <a href="https://www.youtube.com/@arabcrafttlancher" target="_blank" class="btn-secondary"><i class="fab fa-youtube"></i> تابعنا على يوتيوب</a>
+                </div>
+
+                <!-- زر تحميل TLauncher -->
+                <div class="launcher-section">
+                    <h3 class="launcher-title"><i class="fas fa-download orange"></i> حمل TLauncher الآن</h3>
+                    <a href="https://tlauncher.org/" target="_blank" class="btn-launcher">
+                        <i class="fas fa-cube"></i>
+                        <span>تحميل TLauncher</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                    <p class="launcher-note">اللانشر المخصص لتشغيل ماين كرافت بسهولة</p>
+                </div>
+
+                <!-- معلومات الاتصال بالسيرفر -->
+                <div class="server-info-section">
+                    <h3 class="server-info-title"><i class="fas fa-server orange"></i> معلومات الاتصال بالسيرفر</h3>
+                    <div class="server-info-grid">
+                        <div class="info-card">
+                            <i class="fas fa-globe"></i>
+                            <span class="info-label">الآي بي:</span>
+                            <span class="info-value">arab_crafworld.aternos.me</span>
+                            <button class="copy-btn" onclick="copyToClipboard('arab_crafworld.aternos.me')">
+                                <i class="fas fa-copy"></i>
+                            </button>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-plug"></i>
+                            <span class="info-label">البورت:</span>
+                            <span class="info-value">60997</span>
+                            <button class="copy-btn" onclick="copyToClipboard('60997')">
+                                <i class="fas fa-copy"></i>
+                            </button>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-tag"></i>
+                            <span class="info-label">الإصدار:</span>
+                            <span class="info-value">1.2</span>
+                        </div>
+                    </div>
+                    <p class="server-info-note">✨ ادخل البيانات في TLauncher واستمتع بالتجربة ✨</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم حول السيرفر -->
+        <section id="about" class="about">
+            <h2 class="section-title"><i class="fas fa-info-circle orange"></i> حول ArabCraft</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-description">
+                        <strong>ArabCraft</strong> هو المجتمع العربي الأول لماين كرافت، تأسس على يد <strong class="orange">Pedro</strong> و <strong class="orange">MHYMN</strong> بهدف خلق بيئة لعب عربية آمنة وممتعة. نحن نقدم تجربة ماين كرافت استثنائية تجمع بين الأصالة والتطور.
+                    </p>
+                    <div class="features-list">
+                        <h3><i class="fas fa-crown orange"></i> مميزاتنا الجبارة:</h3>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> <strong>حماية متطورة:</strong> Anti-Cheat, Anti-Lag</li>
+                            <li><i class="fas fa-check-circle"></i> <strong>سلاسة عالية:</strong> أفضل بنق في المنطقة</li>
+                            <li><i class="fas fa-check-circle"></i> <strong>مودات حصرية:</strong> Custom Plugins</li>
+                            <li><i class="fas fa-check-circle"></i> <strong>نظام اقتصادي:</strong> شوب, بنك, وظائف</li>
+                            <li><i class="fas fa-check-circle"></i> <strong>عوالم متعددة:</strong> سيرفرايزل, سكاي بلوك</li>
+                            <li><i class="fas fa-check-circle"></i> <strong>فعاليات يومية:</strong> مسابقات, جوائز</li>
+                            <li><i class="fas fa-check-circle"></i> <strong>أنظمة ذكية:</strong> حماية من التخريب</li>
+                            <li><i class="fas fa-check-circle"></i> <strong>لوحات متصدرين:</strong> تنافس مع الأصدقاء</li>
+                            <li><i class="fas fa-check-circle"></i> <strong>دعم فني 24/7:</strong> فريق إداري متعاون</li>
+                            <li><i class="fas fa-check-circle"></i> <strong>تحديثات مستمرة:</strong> محتوى جديد كل أسبوع</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://g.top4top.io/p_3697l9ox21.png" alt="ArabCraft Server" class="server-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم القوانين -->
+        <section id="rules" class="rules">
+            <h2 class="section-title"><i class="fas fa-gavel orange"></i> قوانين المجتمع (50 قانون)</h2>
+            <div class="rules-grid">
+                <div class="rules-category">
+                    <h3><i class="fas fa-shield-alt orange"></i> قوانين عامة</h3>
+                    <ol>
+                        <li>الاحترام المتبادل بين جميع الأعضاء</li>
+                        <li>يمنع السبام والإزعاج في الشات</li>
+                        <li>الالتزام بقوانين ديسكورد العامة</li>
+                        <li>يمنع نشر روابط دعائية</li>
+                        <li>استخدام الأقسام الصحيحة للمحادثات</li>
+                        <li>يمنع التحرش أو التنمر بأي شكل</li>
+                        <li>احترام جميع الأديان والمذاهب</li>
+                        <li>يمنع استخدام ألفاظ خارجة</li>
+                        <li>الالتزام بتعليمات الإداريين</li>
+                        <li>الإبلاغ عن أي مخالفة للإدارة</li>
+                    </ol>
+                </div>
+                <div class="rules-category">
+                    <h3><i class="fas fa-gamepad orange"></i> قوانين اللعب</h3>
+                    <ol start="11">
+                        <li>يمنع استخدام برامج الغش</li>
+                        <li>يمنع التخريب العمدي</li>
+                        <li>الالتزام بقوانين كل عالم</li>
+                        <li>يمنع استغلال الأخطاء البرمجية</li>
+                        <li>الإبلاغ عن أي خلل فني</li>
+                        <li>يمنع التكرار المتعمد للإزعاج</li>
+                        <li>احترام مناطق اللاعبين الآخرين</li>
+                        <li>يمنع سرقة المحتويات</li>
+                        <li>الالتزام بنظام البيع والشراء</li>
+                        <li>يمنع الترويج لسيرفرات أخرى</li>
+                    </ol>
+                </div>
+                <div class="rules-category">
+                    <h3><i class="fas fa-microphone-alt orange"></i> قوانين الصوت</h3>
+                    <ol start="21">
+                        <li>يمنع استخدام مؤثرات صوتية مزعجة</li>
+                        <li>احترام الروم الصوتي المخصص</li>
+                        <li>يمنع تشغيل موسيقى بصوت عالي</li>
+                        <li>عدم مقاطعة المتحدثين</li>
+                        <li>استخدام بوش تو توك</li>
+                        <li>يمنع الصراخ في المايك</li>
+                        <li>عدم مشاركة معلومات شخصية</li>
+                        <li>احترام خصوصية الآخرين</li>
+                        <li>يمنع تسجيل المحادثات بدون إذن</li>
+                        <li>الالتزام بقوانين الروم الصوتي</li>
+                    </ol>
+                </div>
+                <div class="rules-category">
+                    <h3><i class="fas fa-store orange"></i> قوانين المتجر</h3>
+                    <ol start="31">
+                        <li>الالتزام بنظام الأسعار المحدد</li>
+                        <li>يمنع الاحتيال في البيع والشراء</li>
+                        <li>الإبلاغ عن أي عملية مشبوهة</li>
+                        <li>الالتزام بسياسة الاسترجاع</li>
+                        <li>عدم استغلال العروض بشكل غير عادل</li>
+                        <li>احترام حقوق الملكية الفكرية</li>
+                        <li>يمنع بيع الحسابات أو النقاط</li>
+                        <li>الالتزام بقوانين الدفع</li>
+                        <li>التأكد من صحة المعلومات</li>
+                        <li>التواصل مع الدعم في حال وجود مشكلة</li>
+                    </ol>
+                </div>
+                <div class="rules-category">
+                    <h3><i class="fas fa-flag orange"></i> قوانين العقوبات</h3>
+                    <ol start="41">
+                        <li>المخالفة الأولى: إنذار</li>
+                        <li>المخالفة الثانية: كتم 6 ساعات</li>
+                        <li>المخالفة الثالثة: كتم 24 ساعة</li>
+                        <li>المخالفة الرابعة: حظر مؤقت 3 أيام</li>
+                        <li>المخالفة الخامسة: حظر أسبوع</li>
+                        <li>المخالفات الجسيمة: حظر دائم</li>
+                        <li>الغش: حظر فوري دائم</li>
+                        <li>التحرش: حظر فوري دائم</li>
+                        <li>التهكير: حظر فوري + إبلاغ</li>
+                        <li>الإدارة تملك الحق في التصرف حسب الموقف</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الاقتراحات -->
+        <section id="suggestions" class="suggestions">
+            <h2 class="section-title"><i class="fas fa-lightbulb orange"></i> قسم الاقتراحات</h2>
+            <div class="suggestions-container">
+                <p>لديك فكرة لتطوير السيرفر؟ شاركنا اقتراحك وسيتم مناقشته!</p>
+                <form id="suggestionForm">
+                    <div class="form-group">
+                        <textarea id="suggestionText" placeholder="اكتب اقتراحك هنا..." rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> إرسال الاقتراح</button>
+                </form>
+                <div id="suggestionFeedback" class="feedback"></div>
+            </div>
+        </section>
+
+        <!-- قسم الإبلاغ عن مشكلة -->
+        <section id="report" class="report">
+            <h2 class="section-title"><i class="fas fa-exclamation-triangle orange"></i> الإبلاغ عن مشكلة</h2>
+            <div class="report-container">
+                <p>واجهت مشكلة في السيرفر؟ أبلغنا وسنتواصل معك.</p>
+                <form id="reportForm">
+                    <div class="form-group">
+                        <textarea id="issueText" placeholder="اكتب المشكلة بالتفصيل..." rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-report"><i class="fas fa-bug"></i> إرسال التقرير</button>
+                </form>
+                <div id="reportFeedback" class="feedback"></div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="social-links">
+                <a href="https://discord.gg/Q6xySAXV" target="_blank" class="social-link discord">
+                    <i class="fab fa-discord"></i> ديسكورد
+                </a>
+                <a href="https://www.youtube.com/@arabcrafttlancher" target="_blank" class="social-link youtube">
+                    <i class="fab fa-youtube"></i> يوتيوب
+                </a>
+            </div>
+            <p>ArabCraft 2025 © جميع الحقوق محفوظة</p>
+            <p>المؤسسين: <strong class="orange">Pedro</strong> و <strong class="orange">MHYMN</strong> | يوزر: <strong>p5._.</strong></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
